@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Olive Vine Spot | Privacy Policy</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafef5;
+      color: #1e2a1f;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .nav-links a, .footer-brand {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Green Theme Palette (matching Terms page) */
+    :root {
+      --deep-forest: #1a3b2f;
+      --sage: #8aa67b;
+      --olive: #5f7e4e;
+      --cream: #fef9e6;
+      --moss-light: #d4e2c6;
+      --charcoal: #2c3e2b;
+    }
+
+    /* HEADER & NAVIGATION */
+    header {
+      background: white;
+      box-shadow: 0 4px 20px rgba(0, 32, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--deep-forest);
+    }
+    .logo span {
+      color: var(--olive);
+      font-style: italic;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--deep-forest);
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    .nav-links a:hover {
+      color: var(--olive);
+      border-bottom: 2px solid var(--sage);
+    }
+
+    /* page header */
+    .page-header {
+      background: linear-gradient(135deg, #e0ecd6 0%, #cbe2bc 100%);
+      padding: 3rem 0;
+      border-radius: 0 0 40px 40px;
+      margin-bottom: 2.5rem;
+    }
+    .page-header h1 {
+      font-size: 2.8rem;
+      color: var(--deep-forest);
+      margin-bottom: 0.5rem;
+    }
+    .page-header p {
+      font-size: 1.2rem;
+      color: #2a4b25;
+    }
+
+    /* privacy content styling */
+    .privacy-content {
+      background: white;
+      border-radius: 36px;
+      padding: 2.5rem;
+      box-shadow: 0 15px 30px -12px rgba(0, 0, 0, 0.05);
+      margin: 2rem 0 3rem;
+    }
+    .privacy-content h2 {
+      font-size: 1.8rem;
+      color: var(--deep-forest);
+      margin: 1.8rem 0 1rem 0;
+      border-left: 6px solid var(--sage);
+      padding-left: 1rem;
+    }
+    .privacy-content h2:first-of-type {
+      margin-top: 0;
+    }
+    .privacy-content p {
+      margin-bottom: 1.2rem;
+      font-size: 1.05rem;
+      color: #2c3a2a;
+    }
+    .privacy-content ul, .privacy-content ol {
+      margin: 1rem 0 1.5rem 2rem;
+    }
+    .privacy-content li {
+      margin-bottom: 0.6rem;
+    }
+    .privacy-content a {
+      color: var(--olive);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid var(--sage);
+    }
+    .privacy-content a:hover {
+      color: var(--deep-forest);
+    }
+    .badge-note {
+      background: var(--moss-light);
+      padding: 1rem 1.5rem;
+      border-radius: 28px;
+      margin: 1.5rem 0;
+      font-style: italic;
+      border-left: 4px solid var(--olive);
+    }
+    hr {
+      margin: 2rem 0;
+      border: none;
+      height: 2px;
+      background: linear-gradient(to right, #d4e2c6, transparent);
+    }
+    .last-updated {
+      font-size: 0.9rem;
+      color: #6a7a63;
+      text-align: right;
+      margin-top: 2rem;
+    }
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1.5rem 0;
+      background: #f9fdf5;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    .data-table th, .data-table td {
+      border: 1px solid #d0e2c0;
+      padding: 12px 16px;
+      text-align: left;
+      vertical-align: top;
+    }
+    .data-table th {
+      background-color: #e2efd6;
+      font-weight: 600;
+      color: #1e3a2f;
+    }
+
+    footer {
+      background: var(--deep-forest);
+      color: #e2f0da;
+      padding: 3rem 0 1.5rem;
+      margin-top: 2rem;
+      border-radius: 40px 40px 0 0;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    .footer-brand h3 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+    .footer-contact i {
+      margin-right: 8px;
+      width: 24px;
+    }
+    .footer-contact p {
+      margin: 10px 0;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      border-top: 1px solid #577a48;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .page-header h1 {
+        font-size: 2rem;
+      }
+      .privacy-content {
+        padding: 1.5rem;
+      }
+      .container {
+        padding: 0 1.2rem;
+      }
+      .data-table th, .data-table td {
+        padding: 8px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Olive <span>Vine Spot</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- page header -->
+  <div class="page-header">
+    <div class="container">
+      <h1>Privacy Policy</h1>
+      <p>🌿 Your trust grows with us — how we care for your personal data with transparency and respect.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="privacy-content">
+      <p><strong>At Olive Vine Spot (“we,” “us,” or “our”),</strong> we believe that protecting your personal information is as essential as nurturing a garden. This Privacy Policy explains how we collect, use, disclose, and safeguard your data when you visit our website (<a href="#">www.olivevinespot.com</a>), interact with our community, or use our services. By engaging with us, you entrust us with your information — we honor that trust with rigorous care and full transparency.</p>
+
+      <div class="badge-note">
+        <i class="fas fa-hand-holding-heart" style="margin-right: 8px; color: #5f7e4e;"></i> 
+        <strong>Our commitment:</strong> We never sell your personal data. We’re dedicated to fostering a safe digital environment where gardeners can flourish without privacy concerns.
+      </div>
+
+      <h2>1. Information We Collect</h2>
+      <p>We collect information that helps us deliver a rich, personalized experience, improve our content, and maintain a secure platform. The categories of data include:</p>
+      <ul>
+        <li><strong>Personal Identifiers:</strong> Name, email address, mailing address, phone number (when you register, subscribe to our newsletter, purchase a digital product, or participate in workshops).</li>
+        <li><strong>Account Credentials:</strong> Username and password hash (if you create a member profile).</li>
+        <li><strong>User-Generated Content:</strong> Comments, forum posts, gardening photos, and reviews you voluntarily share.</li>
+        <li><strong>Transaction Data:</strong> Billing details and purchase history (payment processing is handled by secure third-party gateways; we never store full payment card numbers).</li>
+        <li><strong>Technical & Usage Data:</strong> IP address, browser type, device identifiers, pages visited, time spent, and referring URLs (via cookies and analytics tools).</li>
+        <li><strong>Communication Data:</strong> Correspondence with our support team, feedback, or survey responses.</li>
+      </ul>
+
+      <h2>2. How We Use Your Information</h2>
+      <p>We use the collected data to tend to our community’s needs, always acting in accordance with your preferences and applicable laws. Purposes include:</p>
+      <ul>
+        <li>✅ Delivering and personalizing gardening content, guides, and recommendations.</li>
+        <li>✅ Processing your purchases, workshop registrations, and managing digital product access.</li>
+        <li>✅ Sending you seasonal gardening tips, promotional offers (only with your consent), and service-related announcements.</li>
+        <li>✅ Responding to inquiries, comments, or technical support requests.</li>
+        <li>✅ Enhancing website security, preventing fraud, and monitoring site performance.</li>
+        <li>✅ Analyzing aggregated trends to improve our educational resources and user experience.</li>
+        <li>✅ Complying with legal obligations and enforcing our Terms of Service.</li>
+      </ul>
+
+      <h2>3. Legal Basis for Processing (GDPR & CCPA Rights)</h2>
+      <p>If you reside in the European Economic Area (EEA) or California, certain data protection laws grant you additional rights. We process your data based on: (i) your consent, (ii) performance of a contract, (iii) compliance with legal obligations, or (iv) legitimate interests (e.g., improving our services). You may withdraw consent at any time without affecting lawfulness based on prior consent.</p>
+      
+      <div class="badge-note">
+        <i class="fas fa-gavel"></i> <strong>Your Privacy Rights:</strong> You can request access, correction, deletion, or portability of your personal data. To exercise these rights, email <strong>privacy@olivevinespot.com</strong>. We will respond within 30 days. California residents also have the right to opt-out of the “sale” of personal information — we do not sell your data, so no action required.
+      </div>
+
+      <h2>4. Cookies & Tracking Technologies</h2>
+      <p>We use cookies, pixels, and similar technologies to enhance functionality, analyze site traffic, and remember preferences. Cookies help us understand which articles resonate most with our gardening community. You can manage cookie settings via your browser or our <a href="cookies.html">Cookies Policy</a>. Essential cookies cannot be disabled as they keep the site operational.</p>
+
+      <h2>5. Sharing & Disclosure of Information</h2>
+      <p>We never sell your personal information. However, we may share data with trusted third parties in the following limited circumstances:</p>
+      <table class="data-table">
+        <thead>
+          <tr><th>Recipient Type</th><th>Purpose</th><th>Example</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Service Providers</td><td>Payment processing, email delivery, hosting, analytics</td><td>Stripe, Mailchimp, Google Analytics</td></tr>
+          <tr><td>Business Partners</td><td>Co-hosted workshops or giveaways (with your consent)</td><td>Local nurseries, seed exchanges</td></tr>
+          <tr><td>Legal & Safety</td><td>Comply with laws, protect rights, prevent harm</td><td>Court orders, fraud investigations</td></tr>
+          <tr><td>Community Features</td><td>Public forums – your username and comments may be visible to all visitors</td><td>Discussion threads, garden photo gallery</td></tr>
+        </tbody>
+      </table>
+      <p>We require all third parties to respect the security of your data and to treat it in accordance with the law.</p>
+
+      <h2>6. Data Retention & Security</h2>
+      <p>We retain your personal information only as long as necessary to fulfill the purposes outlined in this policy, unless a longer retention period is required by law. For active accounts and newsletter subscribers, we keep data until you request deletion or unsubscribe. Security measures include SSL encryption, restricted access, regular vulnerability scanning, and staff training on data protection. While no system is 100% secure, we strive to use commercially acceptable means to protect your information.</p>
+
+      <h2>7. Children’s Privacy</h2>
+      <p>Our website is intended for a general audience and does not knowingly collect personal information from children under 13 years of age. If you believe a child has provided us with data without parental consent, please contact us immediately, and we will take steps to delete such information. For minors between 13 and 18, we encourage parental supervision when engaging with our community forums.</p>
+
+      <h2>8. International Data Transfers</h2>
+      <p>Olive Vine Spot operates primarily from the United States. If you access our website from outside the US, your information may be transferred to, stored, and processed in the US or other countries where our service providers are located. By using our services, you consent to such transfer. We ensure appropriate safeguards (such as Standard Contractual Clauses) are in place for cross-border data transfers.</p>
+
+      <h2>9. Email & Marketing Choices</h2>
+      <p>When you subscribe to our newsletter, you’ll receive inspiring gardening content, exclusive offers, and event updates. You can opt out at any time by clicking the “unsubscribe” link at the bottom of our emails or by updating your account preferences. Even if you opt out of marketing emails, we may still send you service-related messages (e.g., order confirmations or policy updates).</p>
+
+      <h2>10. Your Rights & How to Exercise Them</h2>
+      <p>Depending on your location, you may have the right to:</p>
+      <ul>
+        <li><i class="fas fa-user-check"></i> <strong>Access:</strong> Request a copy of the personal data we hold about you.</li>
+        <li><i class="fas fa-edit"></i> <strong>Rectification:</strong> Correct inaccurate or incomplete information.</li>
+        <li><i class="fas fa-trash-alt"></i> <strong>Erasure:</strong> Ask us to delete your data (subject to legal exceptions).</li>
+        <li><i class="fas fa-ban"></i> <strong>Object/Restrict:</strong> Object to certain processing or request restriction.</li>
+        <li><i class="fas fa-download"></i> <strong>Portability:</strong> Receive a structured, machine-readable copy of your data.</li>
+      </ul>
+      <p>To make a request, email <strong>privacy@olivevinespot.com</strong> with “Privacy Request” in the subject line. We may need to verify your identity before processing. You also have the right to lodge a complaint with your local supervisory authority.</p>
+
+      <h2>11. Third-Party Links & Embedded Content</h2>
+      <p>Our articles may include links to external sites (seed suppliers, gardening tools) or embedded videos (e.g., YouTube). Those third-party platforms have independent privacy policies, and we are not responsible for their practices. We encourage you to review their policies before providing any personal information.</p>
+
+      <h2>12. Updates to This Privacy Policy</h2>
+      <p>We may revise this Privacy Policy from time to time to reflect changes in our practices or legal requirements. The updated version will be indicated by a revised “Last Updated” date. We encourage you to review this page periodically. Your continued use after changes constitute acceptance of the modified policy. Material changes will be highlighted by a notice on our homepage or via email.</p>
+
+      <hr>
+
+      <h2>🌱 Gardening Together With Trust</h2>
+      <p>We believe that transparency builds the strongest roots. Whether you're here for organic pest control tips, heirloom tomato guides, or simply the joy of growing, we’re honored to support your journey. Our data practices are designed to respect your autonomy and protect your privacy like we protect a delicate seedling. If you have any questions or simply want to say hello, our Green Steward team is always nearby.</p>
+      
+      <ul>
+        <li><i class="fas fa-seedling"></i> No data exploitation — we’re gardeners, not data brokers.</li>
+        <li><i class="fas fa-lock"></i> Secure by design — we continuously audit our systems.</li>
+        <li><i class="fas fa-comment-dots"></i> Your voice matters — reach out anytime for privacy concerns.</li>
+      </ul>
+
+      <div class="badge-note">
+        <i class="fas fa-leaf"></i> By using Olive Vine Spot, you acknowledge that you have read and understood this Privacy Policy. Thank you for being part of a community that values both sustainability and digital responsibility.
+      </div>
+
+      <div class="last-updated">
+        <i class="far fa-calendar-alt"></i> Last Updated: March 21, 2026
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Olive Vine Spot</h3>
+        <p><i class="fas fa-leaf"></i> Cultivating harmony since 2012</p>
+      </div>
+      <div class="footer-contact">
+        <h4>📍 Visit & Inquiries</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 142 Green Haven Lane, Suite 1, Austin, TX 78704, USA</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (512) 876-2345</p>
+        <p><i class="fas fa-envelope"></i> hello@olivevinespot.com</p>
+        <p><i class="fas fa-clock"></i> Mon-Sat: 9am - 6pm | Sun: Garden workshops</p>
+      </div>
+      <div>
+        <h4>🌻 Let's Grow Together</h4>
+        <p>Follow us for daily gardening tips and seasonal advice.</p>
+        <div style="font-size: 1.6rem; letter-spacing: 12px;">
+          <i class="fab fa-instagram"></i> <i class="fab fa-pinterest"></i> <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Olive Vine Spot — All Rights Reserved. Cultivate joy, nurture nature. | This Privacy Policy reflects our unwavering dedication to protecting your personal data.</p>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

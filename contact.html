@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Olive Vine Spot | Get in Touch — Gardening Community</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fafef5;
+      color: #1e2a1f;
+      line-height: 1.5;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4, .logo, .nav-links a, .footer-brand {
+      font-family: 'Playfair Display', serif;
+    }
+
+    /* Green Theme Palette */
+    :root {
+      --deep-forest: #1a3b2f;
+      --sage: #8aa67b;
+      --olive: #5f7e4e;
+      --cream: #fef9e6;
+      --moss-light: #d4e2c6;
+      --charcoal: #2c3e2b;
+    }
+
+    /* HEADER & NAVIGATION */
+    header {
+      background: white;
+      box-shadow: 0 4px 20px rgba(0, 32, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--deep-forest);
+    }
+    .logo span {
+      color: var(--olive);
+      font-style: italic;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 500;
+      color: var(--deep-forest);
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+    .nav-links a:hover {
+      color: var(--olive);
+      border-bottom: 2px solid var(--sage);
+    }
+
+    /* page hero (soft) */
+    .page-hero {
+      background: linear-gradient(120deg, #e0efd3 0%, #cbe3bc 100%);
+      padding: 3rem 0 2.5rem;
+      margin-bottom: 2rem;
+      border-radius: 0 0 48px 48px;
+    }
+    .page-hero h1 {
+      font-size: 2.8rem;
+      color: var(--deep-forest);
+      margin-bottom: 0.5rem;
+    }
+    .page-hero p {
+      font-size: 1.2rem;
+      color: #2f5430;
+      max-width: 800px;
+    }
+
+    /* contact main grid */
+    .contact-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3rem;
+      margin: 3rem 0 4rem;
+    }
+    .contact-form-card {
+      flex: 1.2;
+      background: white;
+      border-radius: 36px;
+      box-shadow: 0 20px 35px -12px rgba(0, 32, 0, 0.08);
+      padding: 2rem 2rem 2.5rem;
+      transition: all 0.2s;
+    }
+    .contact-info-card {
+      flex: 0.9;
+      background: var(--moss-light);
+      border-radius: 36px;
+      padding: 2rem;
+      box-shadow: 0 12px 25px rgba(0,0,0,0.05);
+    }
+    .form-group {
+      margin-bottom: 1.6rem;
+    }
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--deep-forest);
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 0.9rem 1rem;
+      border: 1.5px solid #dde9d4;
+      border-radius: 28px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      background: #fefef9;
+      transition: 0.2s;
+    }
+    input:focus, textarea:focus, select:focus {
+      outline: none;
+      border-color: var(--olive);
+      box-shadow: 0 0 0 3px rgba(95, 126, 78, 0.2);
+    }
+    .btn-submit {
+      background: var(--olive);
+      color: white;
+      padding: 12px 28px;
+      border: none;
+      border-radius: 40px;
+      font-weight: 700;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.2s;
+      width: 100%;
+      font-family: 'Inter', sans-serif;
+    }
+    .btn-submit:hover {
+      background: var(--deep-forest);
+      transform: translateY(-2px);
+    }
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 2rem;
+    }
+    .info-icon {
+      font-size: 1.8rem;
+      color: var(--olive);
+      min-width: 48px;
+    }
+    .info-text h4 {
+      font-size: 1.2rem;
+      margin-bottom: 0.3rem;
+      color: var(--deep-forest);
+    }
+    .info-text p, .info-text a {
+      color: #2d482b;
+      text-decoration: none;
+    }
+    .social-links-contact {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1.2rem;
+    }
+    .social-links-contact a {
+      background: white;
+      width: 44px;
+      height: 44px;
+      border-radius: 60px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: var(--olive);
+      transition: 0.2s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+    }
+    .social-links-contact a:hover {
+      background: var(--olive);
+      color: white;
+      transform: translateY(-3px);
+    }
+    .map-placeholder {
+      background: #e2ebd3;
+      border-radius: 28px;
+      margin: 2rem 0 1rem;
+      padding: 1rem;
+      text-align: center;
+      font-weight: 500;
+    }
+    .map-placeholder i {
+      font-size: 2.4rem;
+      color: var(--deep-forest);
+      margin-bottom: 0.5rem;
+      display: inline-block;
+    }
+    .faq-mini {
+      margin-top: 2.5rem;
+      border-top: 2px dashed #bcd0aa;
+      padding-top: 1.8rem;
+    }
+    .faq-mini details {
+      margin-bottom: 1rem;
+      background: #fefcf0;
+      padding: 0.8rem 1.2rem;
+      border-radius: 24px;
+    }
+    summary {
+      font-weight: 700;
+      color: var(--deep-forest);
+      cursor: pointer;
+    }
+    footer {
+      background: var(--deep-forest);
+      color: #e2f0da;
+      padding: 3rem 0 1.5rem;
+      margin-top: 3rem;
+      border-radius: 40px 40px 0 0;
+    }
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 2rem;
+    }
+    .footer-brand h3 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+    .footer-contact i {
+      margin-right: 8px;
+      width: 24px;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      border-top: 1px solid #577a48;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+    }
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .container {
+        padding: 0 1.5rem;
+      }
+      .page-hero h1 {
+        font-size: 2rem;
+      }
+      .contact-grid {
+        flex-direction: column;
+      }
+    }
+    .success-message {
+      background: #d9f0cf;
+      color: #1f4f1a;
+      padding: 1rem;
+      border-radius: 40px;
+      margin-bottom: 1.5rem;
+      text-align: center;
+      font-weight: 500;
+      display: none;
+    }
+    .required-star {
+      color: #c97e5a;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">Olive <span>Vine Spot</span></div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" style="color: var(--olive); border-bottom: 2px solid var(--sage);">Contact</a></li>
+        <li><a href="terms.html">Terms Of Privacy</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="cookies.html">Cookies Policy</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- page header -->
+  <div class="page-hero">
+    <div class="container">
+      <h1>🌿 Let’s grow together</h1>
+      <p>Reach out for gardening advice, collaborations, workshop inquiries, or just to share your harvest joy. We’re rooted in community.</p>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="contact-grid">
+      <!-- contact form section -->
+      <div class="contact-form-card">
+        <h2 style="font-size: 1.8rem; margin-bottom: 0.5rem; color: var(--deep-forest);">Send us a note</h2>
+        <p style="margin-bottom: 1.8rem; color: #48633e;">We’d love to hear from you — reply within 24-48 hours.</p>
+        <div id="formSuccessMsg" class="success-message">
+          <i class="fas fa-check-circle"></i> Thank you! Your message has been received. Our garden team will get back to you soon.
+        </div>
+        <form id="contactForm" action="#" method="POST">
+          <div class="form-group">
+            <label>Full name <span class="required-star">*</span></label>
+            <input type="text" id="fullname" placeholder="e.g., Lily Greenwood" required>
+          </div>
+          <div class="form-group">
+            <label>Email address <span class="required-star">*</span></label>
+            <input type="email" id="email" placeholder="hello@example.com" required>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select id="subject">
+              <option value="Gardening question">🌱 Gardening question / plant care</option>
+              <option value="Workshop & events">🧑‍🌾 Workshop & events</option>
+              <option value="Collaboration">🤝 Collaboration / press</option>
+              <option value="General feedback">💬 General feedback</option>
+              <option value="Other">🌸 Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Your message <span class="required-star">*</span></label>
+            <textarea rows="5" id="message" placeholder="Tell us about your gardening dreams, questions, or ideas..." required></textarea>
+          </div>
+          <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Send message</button>
+          <p style="font-size: 0.75rem; margin-top: 1rem; color: #678a58;">We respect your privacy. Your info stays safe with us.</p>
+        </form>
+      </div>
+
+      <!-- contact info & extra -->
+      <div class="contact-info-card">
+        <h3 style="font-size: 1.6rem; margin-bottom: 1.5rem;">🌻 Reach us directly</h3>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-map-pin"></i></div>
+          <div class="info-text">
+            <h4>Garden HQ & Visitor hours</h4>
+            <p>142 Green Haven Lane, Suite 1, Austin, TX 78704, USA<br>Mon–Sat: 9am – 6pm | Sunday: Workshops & community planting</p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+          <div class="info-text">
+            <h4>Phone & WhatsApp</h4>
+            <p>+1 (512) 876-2345 <br> <span style="font-size: 0.85rem;">Call for urgent garden queries</span></p>
+          </div>
+        </div>
+        <div class="info-item">
+          <div class="info-icon"><i class="fas fa-envelope-open-text"></i></div>
+          <div class="info-text">
+            <h4>Email correspondence</h4>
+            <p><a href="mailto:hello@olivevinespot.com">hello@olivevinespot.com</a><br> <a href="mailto:support@olivevinespot.com">support@olivevinespot.com</a> (plant clinic)</p>
+          </div>
+        </div>
+        <div class="social-links-contact">
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+
+        <!-- mini map placeholder (interactive vibe) -->
+        <div class="map-placeholder">
+          <i class="fas fa-map-marked-alt"></i>
+          <p><strong>🌿 Find our urban demonstration garden</strong><br>We are located next to Zilker Botanical Gardens. Open for tours every first Saturday.</p>
+          <div style="background: #cbdbb8; border-radius: 20px; height: 110px; display: flex; align-items: center; justify-content: center; margin-top: 10px; font-size: 0.9rem;">
+            <i class="fas fa-tree"></i>  Interactive garden map — visit us! 🌳
+          </div>
+        </div>
+
+        <!-- FAQ accordion mini -->
+        <div class="faq-mini">
+          <h4><i class="fas fa-question-circle"></i> Quick answers</h4>
+          <details>
+            <summary>Do you offer virtual gardening consultations?</summary>
+            <p>Yes! We provide personalized 1:1 video sessions with master gardeners. Book via email: hello@olivevinespot.com.</p>
+          </details>
+          <details>
+            <summary>How can I volunteer at Olive Vine Spot?</summary>
+            <p>We welcome volunteers for our regenerative farm days. Fill the contact form with "Volunteer" subject, and we’ll share upcoming dates.</p>
+          </details>
+          <details>
+            <summary>Can I submit my garden story?</summary>
+            <p>Absolutely! We love featuring community gardens. Send your story & photos via this form — we may feature on our blog.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    <!-- extra flourish / gardening tips block (unique + relevant) -->
+    <div style="background: #ffffff; border-radius: 36px; padding: 1.8rem; margin: 2rem 0 3rem; box-shadow: 0 8px 20px rgba(0,0,0,0.02); border: 1px solid #e3f0da;">
+      <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; align-items: center; justify-content: space-between;">
+        <div>
+          <h3 style="color: var(--deep-forest);"><i class="fas fa-seedling"></i>  Before you write — seasonal gardening hotline</h3>
+          <p style="margin-top: 0.5rem;">Call our free “Growline” every Wednesday 3–5pm CST: <strong>+1 (512) 876-GROW</strong> for instant plant troubleshooting. Also, join our <strong>monthly newsletter</strong> to get free composting e-book and early event access.</p>
+        </div>
+        <div>
+          <a href="#" style="background: var(--sage); padding: 10px 22px; border-radius: 40px; color: white; text-decoration: none; font-weight: 600; display: inline-block;">Newsletter signup →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>Olive Vine Spot</h3>
+        <p><i class="fas fa-leaf"></i> Cultivating harmony since 2012</p>
+      </div>
+      <div class="footer-contact">
+        <h4>📍 Visit & Inquiries</h4>
+        <p><i class="fas fa-map-marker-alt"></i> 142 Green Haven Lane, Suite 1, Austin, TX 78704, USA</p>
+        <p><i class="fas fa-phone-alt"></i> +1 (512) 876-2345</p>
+        <p><i class="fas fa-envelope"></i> hello@olivevinespot.com</p>
+        <p><i class="fas fa-clock"></i> Mon-Sat: 9am - 6pm | Sun: Garden workshops</p>
+      </div>
+      <div>
+        <h4>🌻 Let's Grow Together</h4>
+        <p>Follow us for daily gardening tips and seasonal advice.</p>
+        <div style="font-size: 1.6rem; letter-spacing: 12px;">
+          <i class="fab fa-instagram"></i> <i class="fab fa-pinterest"></i> <i class="fab fa-youtube"></i>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">
+      <p>© 2025 Olive Vine Spot — All Rights Reserved. Cultivate joy, nurture nature. | Contact our green team anytime — rooted in community care.</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Simple client-side form handling with success message (demo)
+  const contactForm = document.getElementById('contactForm');
+  const successDiv = document.getElementById('formSuccessMsg');
+
+  contactForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    // basic validation
+    const fullname = document.getElementById('fullname').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    if (!fullname || !email || !message) {
+      alert('🌿 Please fill in all required fields: name, email, and message.');
+      return;
+    }
+    if (!email.includes('@') || !email.includes('.')) {
+      alert('Please enter a valid email address (e.g., name@domain.com).');
+      return;
+    }
+
+    // success simulation (since no backend, but good UX)
+    successDiv.style.display = 'block';
+    contactForm.reset();
+    // auto-hide after 5 seconds
+    setTimeout(() => {
+      successDiv.style.display = 'none';
+    }, 5000);
+    // optional: scroll to success message
+    successDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+</script>
+</body>
+</html>
